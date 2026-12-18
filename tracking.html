@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Shipment | Masterpiece Couriers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="https://www.masterpiececouriers.co.ke/images/MCS_CONCEPT1.jpg"
+                 alt="Masterpiece Couriers Logo">
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="packaging.html">Packaging</a>
+            <a href="tracking.html" class="active">Track Shipment</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="tracking-section">
+        <div class="tracking-container">
+
+            <div class="tracking-content">
+                <span class="tracking-label">SHIPMENT TRACKING</span>
+
+                <h2>Where is your shipment?</h2>
+
+                <p>
+                    Enter your shipment tracking number below to request
+                    an update on your parcel.
+                </p>
+
+                <form id="trackingForm" class="tracking-form">
+                    <input
+                        type="text"
+                        id="trackingNumber"
+                        placeholder="Enter your tracking number"
+                        required
+                    >
+
+                    <button type="submit">Track Shipment</button>
+                </form>
+
+                <div id="trackingMessage"
+                     class="tracking-message"
+                     role="status"
+                     aria-live="polite"></div>
+
+                <small>
+                    Our online tracking service is not yet connected
+                    to the shipment database. Contact our support team
+                    for an accurate parcel update.
+                </small>
+            </div>
+
+            <div class="tracking-image">
+                <div class="tracking-icon">📦</div>
+                <h3>Your Parcel, Our Priority</h3>
+                <p>Reliable delivery. Personal support.</p>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; <span id="currentYear"></span>
+        Masterpiece Couriers. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="tracking.js"></script>
+</body>
+</html>
